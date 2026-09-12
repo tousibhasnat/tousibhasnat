@@ -2,7 +2,7 @@
 I'm Tousib, a CSE student based in Dhaka, Bangladesh.
 I mostly work on Flutter & mobile app development, with some backend and API integration work on the side.
 I also explore cybersecurity and AI/ML when I get the chance.
-This is a fresh profile where I'll be uploading some smaller projects, experiments, and things I'm currently working on. Everything here is built from scratch, no copy/paste templates.
+This is a fresh profile where I'll be uploading some smaller projects, experiments, and things I'm currently working on.
 
 ---
 ### Tools & Tech
