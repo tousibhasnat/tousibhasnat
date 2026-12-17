@@ -1,21 +1,20 @@
-### Hey there!  <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" width="25"/>
-I'm Tousib, a CSE student based in Dhaka, Bangladesh.
-I mostly work on Flutter & mobile app development, with some backend and API integration work on the side.
-I also explore cybersecurity and AI/ML when I get the chance.
-This is a fresh profile where I'll be uploading some smaller projects, experiments, and things I'm currently working on.
+### Hey there! 👋
+I'm Tousib Hasnat, a CSE student at IIUC based in Chattogram, Bangladesh.
+I'm building my foundation in C, C++ and OOP, and currently learning Data Structures.
+I also practice Dart and build small projects to learn by doing.
+Exploring AI and cybersecurity as interests.
 
 ---
+
 ### Tools & Tech
-- Dart, Flutter, OOP, Widgets
-- REST API Integration, Firebase, SQLite
-- Google Maps Integration, Payment Gateway, Admob
-- VS Code, Git & GitHub
-- C, C++
+- C, C++, OOP
+- Dart
+- Git & GitHub, VS Code
 
 ---
+
 ### A Bit About Me
-- 🌱 Currently learning Flutter & Dart
-- 💡 Love building clean, modern, and simple UI apps
-- 📱 Interested in mobile app development
-- ⚡ Always trying to learn new technologies
+- 🌱 Currently learning Data Structures
 - 🧱 I like building things that are simple, useful, and easy to understand
+- 🌐 Portfolio: https://tousib.iam.bd/
+- 💼 LinkedIn: https://www.linkedin.com/in/tousibhasnat/
